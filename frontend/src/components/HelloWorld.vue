@@ -1,8 +1,8 @@
 <template>
   <section>
     <h2>{{ msg }}</h2>
-    <p>Counter: {{ count }}</p>
-    <button @click="increment">Increment</button>
+  <p>Counter: {{ count }}</p>
+  <v-btn color="primary" @click="increment" class="ma-2">Increment</v-btn>
     
     <hr />
     <NewComponent v-model="childCount" title="Child Component from HelloWorld" description="This is a child component." />
