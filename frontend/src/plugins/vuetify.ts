@@ -13,13 +13,16 @@ export default createVuetify({
     themes: {
       light: {
         colors: {
-          primary: '#1E88E5', // blue - used by color="primary"
-          secondary: '#424242',
-          accent: '#82B1FF',
+          primary: '#1ABC9C', // Teal
+          secondary: '#ECF0F1', // Light Grey
+          accent: '#FFFFFF', // White
           error: '#FF5252',
           info: '#2196F3',
           success: '#4CAF50',
-          warning: '#FB8C00'
+          warning: '#FB8C00',
+          teal: '#1ABC9C',
+          lightGrey: '#ECF0F1',
+          white: '#FFFFFF'
         }
       },
       dark: {
