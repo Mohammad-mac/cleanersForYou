@@ -3,4 +3,7 @@ import App from './App.vue'
 
 import './styles.css'
 
-createApp(App).mount('#app')
+import vuetify from './plugins/vuetify'
+import router from './router'
+
+createApp(App).use(vuetify).use(router).mount('#app')

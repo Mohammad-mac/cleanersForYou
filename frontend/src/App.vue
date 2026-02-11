@@ -1,14 +1,14 @@
 <template>
   <main>
-    <h1>Cleaners For You</h1>
-    <HelloWorld msg="Welcome to Vue 3 + Composition API" />
+      <v-app>
+        <v-main>
+          <router-view />
+        </v-main>
+      </v-app>
   </main>
 </template>
 
-<script setup lang="ts">
-// Using script setup (Composition API)
-import HelloWorld from './components/HelloWorld.vue'
-</script>
+<!-- App is now a routing shell; no script logic required here -->
 
 <style scoped>
 main {
